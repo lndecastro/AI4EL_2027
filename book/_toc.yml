@@ -1,0 +1,51 @@
+# Table of contents — module ORDER lives here, not in filenames.
+# Files under shared/ are staged from AI Literacy 2027 by scripts/stage_shared.py; never edit them here.
+# Module numbers of shared chapters are set in shared_modules.yml; AI4EL modules carry them in their title lines.
+format: jb-book
+root: intro
+parts:
+  - caption: Start Here
+    chapters:
+      - file: shared/getting_started
+  - caption: Understanding AI
+    chapters:
+      - file: shared/generative_ai
+        sections:
+          - file: practice_genai
+      - file: shared/responsible_ai
+        sections:
+          - file: practice_ethics
+  - caption: Working with AI
+    chapters:
+      - file: shared/prompt_engineering
+        sections:
+          - file: practice_prompting
+      - file: shared/context_engineering
+        sections:
+          - file: practice_context
+  - caption: Everyday AI
+    chapters:
+      - file: productivity
+      - file: everyday_decisions
+  - caption: Delegating to AI
+    chapters:
+      - file: shared/agentic_ai
+        sections:
+          - file: practice_agents
+          - file: shared/case_agentic
+  - caption: Creating with AI
+    chapters:
+      - file: creative_partner
+  - caption: Choosing Your Tools
+    chapters:
+      - file: shared/foundation_models_tools
+        sections:
+          - file: practice_tools
+  - caption: Capstone
+    chapters:
+      - file: capstone
+  - caption: Resources
+    chapters:
+      - file: shared/landscape_snapshot
+      - file: activity_bank
+      - file: literacy_links

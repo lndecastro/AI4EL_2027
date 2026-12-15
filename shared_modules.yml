@@ -1,0 +1,41 @@
+# Shared modules reused from AI Literacy 2027.
+# The staging script (scripts/stage_shared.py) copies these files into book/shared/ at build time.
+# Never edit book/shared/ by hand: change the Literacy source, then re-stage.
+
+literacy:
+  repository: https://github.com/lndecastro/AI_Literacy_2027.git
+  # AI4EL follows AI_Literacy_2027: every build fetches the latest version on main.
+  # To freeze AI4EL at a version, replace main with a tag or commit.
+  ref: main
+  book_dir: book
+
+# Chapters reused whole. "number" is the module number shown in AI4EL;
+# the script rewrites the "# Module N:" title line of the staged copy to match.
+chapters:
+  - file: generative_ai.md
+    number: 1
+  - file: responsible_ai.md
+    number: 2
+  - file: prompt_engineering.md
+    number: 3
+  - file: context_engineering.md
+    number: 4
+  - file: agentic_ai.md
+    number: 7
+  - file: foundation_models_tools.md
+    number: 9
+
+# Shared pages without a module number.
+pages:
+  - getting_started.md
+  - landscape_snapshot.md
+
+# Sections extracted from Literacy pages that AI4EL does not include whole.
+# The agents module's accessible-path activities depend on Case 6.
+extracts:
+  - source: case_studies.md
+    label: case-agentic
+    output: case_agentic.md
+    title: "Case Study: Auditing a Research Agent's Work"
+    materials: data/cases/6_agentic
+    materials_zip: data/ai4el_agentic_case.zip

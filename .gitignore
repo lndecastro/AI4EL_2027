@@ -1,0 +1,6 @@
+book/_build/
+book/shared/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
